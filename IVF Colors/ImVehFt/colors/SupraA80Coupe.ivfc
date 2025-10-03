@@ -1,0 +1,26 @@
+#Toyota Supra (A80) Color File for IVF
+#Created by Yochi
+
+vehicle_id 559
+num_colors 6
+
+#Colors
+3 3 3 #0 Black
+255 254 253 #1 Super White
+14 28 101 #2 Royal Sapphire
+154 1 2 #3 Renaissance Red
+26 74 34 #4 Imperial Jade Mica
+181 178 163 #5 Quicksilver Fx
+
+num_variations 6
+
+#SLOT 1: Body
+#SLOT 2: UNUSED
+#SLOT 3: UNUSED
+#SLOT 4: UNUSED
+5 5 0 0
+1 1 0 0
+3 3 0 0
+2 2 0 0
+4 4 0 0
+0 0 0 0
